@@ -1,4 +1,4 @@
-@font-face { font-family: Vazirmatn; src: url(fonts/Vazirmatn.woff2) format('woff2'); font-weight: 100 900; }
+@font-face { font-family: Vazirmatn; src: url(Vazirmatn.woff2) format('woff2'); font-weight: 100 900; }
 :root {
   --bg: #12212e; --panel: #1b2b3a; --raise: #243748; --line: #34495c; --ink: #edf2f6; --muted: #a9bac8;
   --sand: #e8c07a; --win: #1fa88f; --loss: #e0604f; --be: #8593a6;
