@@ -1,0 +1,36 @@
+#app[hidden] { display: none }
+html { -webkit-text-size-adjust: 100% } button, label { touch-action: manipulation } * { -webkit-tap-highlight-color: transparent }
+#welcome { position: fixed; inset: 0; overflow: auto; background: #000; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: calc(36px + env(safe-area-inset-top)) 26px calc(26px + env(safe-area-inset-bottom)) }
+#welcome .b { width: 150px } #welcome .w { width: 220px } #welcome .j { direction: ltr; letter-spacing: 9px; font-size: 12px; font-weight: 700; color: var(--sand); margin-block-end: 14px }
+#welcome ol { padding-inline-start: 22px; display: grid; gap: 10px; max-width: 420px; line-height: 1.9 } #welcome svg { width: 21px; height: 21px; vertical-align: -5px; fill: none; stroke: #6fb2ff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round } #welcome .btn { font-size: 16px; padding: 10px 22px } #welcome p { max-width: 420px; text-align: center }
+@media (max-width: 760px) {
+  body { font-size: 14.5px }
+  #app { height: 100dvh; grid-template: auto 1fr auto / 100% }
+  #top { gap: 12px; padding: calc(9px + env(safe-area-inset-top)) 14px 7px; flex-direction: column; align-items: stretch }
+  .who { max-width: none; min-width: 0 } .who .small { max-width: 70vw } .ava { width: 42px; height: 42px }
+  .target { width: 100% } .target-head { flex-wrap: wrap; gap: 0 12px; font-size: 13px } .target-head strong { font-size: 15px } .scale { margin-inline: 16px; height: 40px }
+  #nav { grid-row: 3; flex-direction: row; gap: 6px; padding: 6px 10px calc(6px + env(safe-area-inset-bottom)); border: 0; border-block-start: 1px solid var(--line); background: var(--panel) }
+  #nav button { flex: 1; text-align: center; padding: 10px 4px } #nav .brand { display: none }
+  #main { grid-row: 2; padding: 13px 13px 26px }
+  input:not([type=checkbox], [type=radio]), select, textarea { font-size: 16px; padding: 9px 10px; min-width: 0 } input[type=date] { -webkit-appearance: none; appearance: none; min-height: 45px }
+  input[type=checkbox] { width: 21px; height: 21px; vertical-align: -5px }
+  .btn { padding: 8px 14px } .btn.mini { padding: 4px 11px }
+  .bar { gap: 7px } .bar h1 { font-size: 16.5px; margin-inline: 3px; flex: 1; text-align: center } .bar .grow { flex-basis: 100%; height: 0 } .bar [data-act=add] { flex: 1 }
+  .donuts { grid-template-columns: 100%; gap: 22px } .donut { flex-direction: column; gap: 12px } .key { width: 100%; max-width: 330px; flex: none } .clock { width: min(320px, 86vw); height: min(320px, 86vw) } .ring { width: 190px; height: 190px }
+  /* trades as cards */
+  #main table:not(.tight), #main table:not(.tight) tbody { display: block } #main table:not(.tight) thead { display: none }
+  #main table:not(.tight) tr { display: flex; flex-wrap: wrap; gap: 3px 12px; align-items: center; background: var(--panel); border-radius: 10px; padding: 10px 13px; margin-block-end: 8px }
+  #main table:not(.tight) td { border: 0; padding: 0; background: none !important }
+  tr[data-act=edit] td:nth-child(2) { order: -3; font-size: 17px } tr[data-act=edit] td:nth-child(5) { order: -2; margin-inline-start: auto; font-weight: 650 } tr[data-act=edit] td:nth-child(1) { order: -1; flex-basis: 100% }
+  tr[data-act=edit] td:nth-child(7)::before { content: attr(data-l) ' '; color: var(--muted) } tr[data-act=edit] td:nth-child(9) { flex-basis: 100% } tr[data-act=edit] td:nth-child(9):empty { display: none } .thumb { width: 84px; height: 54px }
+  .tight td, .tight th { padding-inline: 5px; font-size: 13px }
+  .cal button { min-height: 52px; padding: 3px 5px; min-width: 0; overflow: hidden } .cal .v { font-size: 10px; font-weight: 600 } .cal .d { font-size: 11px } .cal .wd { font-size: 10px; overflow: hidden }
+  /* dialogs fill the screen */
+  dialog, dialog.wide { width: 100vw; max-width: 100vw } dialog#dlg { height: 100dvh; max-height: 100dvh; border: 0; border-radius: 0 } #dlg form, #dlg { display: flex; flex-direction: column } #dlg:not([open]) { display: none } #dlg form { flex: 1; min-height: 100% }
+  .dhead { padding: calc(14px + env(safe-area-inset-top)) 16px 0 } .dbody { padding: 12px 16px; flex: 1; align-content: start } .dfoot { padding: 10px 16px calc(12px + env(safe-area-inset-bottom)) } .dfoot .btn { padding-block: 11px } .dfoot .main { flex: 1 }
+  .entry, .g2, .g3 { grid-template-columns: 1fr } .times { grid-template-columns: 1fr 1fr } .times > :first-child, .times #amt { grid-column: 1 / -1 }
+  .seg { width: 100% } .seg label { flex: 1; text-align: center } .seg span { padding: 9px 4px } .vol .seg { width: auto } .vol .seg span { padding-inline: 13px } #tform .dbody > .row > div { flex: 1 1 100% } #tform .dbody > .row > div[data-f=rushed], #tform .dbody > .row > div[data-f=mood] { flex: 1 1 40% }
+  .checks { gap: 10px } .chips span { padding: 6px 13px }
+  .pday { grid-template-columns: 1fr 120px; gap: 6px 10px; padding-block: 9px } .pday > span { grid-column: 1 / -1 } .form { max-width: none }
+  #toast { bottom: calc(76px + env(safe-area-inset-bottom)); width: max-content } #tip { max-width: 88vw }
+}

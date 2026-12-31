@@ -1,2 +1,10 @@
-# boflow
-BOFLOW JOURNAL - trading journal for iPhone and Android
+# BOFLOW JOURNAL
+
+ژورنال معاملاتی برای آیفون و اندروید. A trading journal for iPhone and Android.
+
+**آیفون:** لینک رو در Safari باز کن، Share و بعد Add to Home Screen.
+**اندروید:** لینک رو در Chrome باز کن و Install رو بزن.
+
+بدون ثبت‌نام و بدون سرور. معاملات فقط روی گوشی خود کاربر ذخیره می‌شن. مرتب از تنظیمات پشتیبان بگیر.
+
+این برنامه فقط برای ثبت و بررسی معاملاته و توصیه‌ی سرمایه‌گذاری نیست.
